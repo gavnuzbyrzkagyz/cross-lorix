@@ -1,17 +1,19 @@
 {
-  "name": "cross_lorix",
-  "version": "1.0.0",
-  "description": "",
+  "name": "cross-lorix",
+  "version": "2.0.0",
+  "description": "Умные боты-напарники для Minecraft",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "license": "MIT",
   "dependencies": {
-    "mineflayer": "^4.37.1",
-    "socks-proxy-agent": "^10.1.0"
+    "mineflayer": "^4.39.1",
+    "mineflayer-pathfinder": "^2.4.5",
+    "vec3": "^0.2.0"
+  },
+  "devDependencies": {
+    "flying-squid": "^1.12.0"
   }
 }
